@@ -236,7 +236,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - 💼 Enterprise Architect with 17+ years experience
 - 🔗 LinkedIn: [linkedin.com/in/vaibhavshukla1603](https://linkedin.com/in/vaibhavshukla1603)
 - 🐙 GitHub: [@vaibhavshukla](https://github.com/vaibhavshukla)
-- 📧 Email: vaibhav.shukla1603@gmail.com
 
 ## 🙏 Acknowledgments
 
